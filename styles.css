@@ -1,0 +1,183 @@
+    /* HTML-Section */
+    body  {font-family: Verdana, Geneva, Tahoma, sans-serif;
+             background-color: #fff;
+             text-align: center;}
+
+
+      h1, h2, h3, h4, h5, h6{font-family: Arial, Helvetica, sans-serif; }
+
+
+      h2 {padding-right: 10%;}
+
+
+
+      /* Headings */
+
+      .section-heading { font-size: 3rem;
+                         line-height: 1.5;
+
+      }
+
+      .big-heading {font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+                    font-size: 3rem;
+                    line-height: 1.5;
+}
+
+/* Title-Css */
+
+#title .container-fluid {background-color: #ff4c68;
+                         padding: 3% 10% 7% 10%;
+                         color: aliceblue;
+}
+
+
+.title-image {width: 300px;
+              transform: rotate(+20deg);
+              margin-top: 10px;
+              position: absolute;
+              right: 30%;
+              z-index: 1;}
+
+
+
+
+   /* Navigation-Bar */
+
+   .navbar-brand {font-family:Georgia, 'Times New Roman', Times, serif;
+                  font-size: 60%;
+                  font-weight: bold;
+         }
+         .navbar {padding-bottom: 20px;}
+
+         .nav-item {padding:0px 18px;}
+         .nav-link {font-size: 10px;
+                    font-family: 'Times New Roman', Times, serif;}
+
+
+           /* Buttons          */
+
+
+     .download-button {margin:5% 3% 5% 0% ;}
+
+
+
+      
+
+       /* Icon-size */
+      
+       .fa-circle-check {font-size: 80px;
+                         color: #ff4c68;}  
+       .fa-bullseye  {font-size: 80px;
+                      color: #ff4c68;}
+       .fa-heart {font-size: 80px;
+                  color: #ff4c68;}
+
+
+       .fa-solid:hover {color: antiquewhite;}
+                   
+                   
+
+       
+        .zone  {padding-bottom: 100px;
+                @media screen {max-width: 900px;} 
+                h1{color: #ff4c68;}}
+         
+
+           /* feature-section */
+       #features {padding: 50px;
+                  margin: 20px 40px 50px;
+                  background-color: #fff;
+                  position: relative;
+                  z-index: 1;}      
+
+
+      .feature-title {font-size: 1.5rem;
+
+      }          
+
+        
+        .no {margin:auto 20% auto;
+             margin-right: 14%;
+             background-color: #fff;
+             position: relative;
+             left: 20px;
+          ;
+
+        }
+     .col-lg-6 {z-index: 1;
+
+                }
+     .col-lg-3-md-3{margin: 20px 40px 50px;
+                    margin-right: 7%;
+                    z-index: 1;}
+
+
+     .col-lg-3 {margin: 20px 30px 50px;
+               
+                }     
+
+
+      /* testimonials */
+
+      #testimonials { 
+                      background-color: #ef8172;
+                      color: #fff;
+                      padding-left: 10% ;
+                      padding-top: 8%;
+                      position: relative;
+                      text-align: center;
+                      z-index: 1}
+
+      .testimonial-text { font-size: 3rem;
+                          line-height: 1.5;
+
+      }                
+
+    .testimonial-image { width: 10%;
+                         border-radius: 100%;
+                         margin: 20px;}
+         
+        
+        #press { text-align: center;
+                 background-color: #ef8172;  
+                 padding-bottom: 3%;
+        }   
+        .press-logo {width: 15%;
+                     margin: 20px 20px 50px;
+        }              
+
+
+        /* pricing */
+
+        #pricing {padding: 100px;
+                  text-align: center;
+                  
+}
+
+     .price-text { font-family:3rem;
+                   line-height:1.5rem ;
+
+     }
+        
+
+@media (max-width:1028px) {
+
+        #title{text-align: center;}
+        .title-image{position: static;
+         transform: rotate(0);}
+}
+
+
+#cta{font-family:Georgia, 'Times New Roman', Times, serif;
+                  padding: 80px;
+                  font-size: 100px;
+                  font-weight: bold;
+                  background-color: #ff4c68;
+                  color: #fff;
+                  text-align: center;
+
+}
+
+
+
+#footer {text-align: center;}
